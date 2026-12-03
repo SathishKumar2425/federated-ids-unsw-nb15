@@ -1,0 +1,89 @@
+=== seed 0 ===
+  seed 0 Centralized-Upper-Bound      F1=0.9572 ROC=0.9887 FPR=0.0924 opF1=0.9344 MIA=0.5258
+  seed 0 Isolated-Edge-Macro          F1=0.9403 ROC=0.9749
+  seed 0 Weighted-FedAvg              F1=0.9534 ROC=0.9867 FPR=0.1016 opF1=0.9256 MIA=0.5251
+  seed 0 Clipped-Weighted-FedAvg      F1=0.9543 ROC=0.9869 FPR=0.1099 opF1=0.9262 MIA=0.5238
+  seed 0 DP-Weighted-FedAvg           F1=0.7726 ROC=0.7362 FPR=0.3596 opF1=0.7398 MIA=0.4748
+  seed 0 Proposed-DP-SecAgg-FedAvg    F1=0.7726 ROC=0.7362 FPR=0.3596 opF1=0.7398 MIA=0.4748
+  seed 0 sweep sigma=0.000 eps=0.00 F1=0.9543
+  seed 0 sweep sigma=0.050 eps=3043.55 F1=0.9520
+  seed 0 sweep sigma=0.100 eps=793.55 F1=0.9534
+  seed 0 sweep sigma=0.300 eps=121.12 F1=0.9505
+  seed 0 sweep sigma=0.600 eps=42.92 F1=0.9395
+  seed 0 sweep sigma=1.000 eps=21.55 F1=0.9095
+  seed 0 sweep sigma=2.047 eps=8.82 F1=0.7726
+=== seed 1 ===
+  seed 1 Centralized-Upper-Bound      F1=0.9576 ROC=0.9884 FPR=0.0931 opF1=0.9350 MIA=0.5151
+  seed 1 Isolated-Edge-Macro          F1=0.9357 ROC=0.9727
+  seed 1 Weighted-FedAvg              F1=0.9532 ROC=0.9862 FPR=0.1011 opF1=0.9286 MIA=0.5229
+  seed 1 Clipped-Weighted-FedAvg      F1=0.9535 ROC=0.9865 FPR=0.1030 opF1=0.9300 MIA=0.5250
+  seed 1 DP-Weighted-FedAvg           F1=0.7054 ROC=0.5239 FPR=0.7074 opF1=0.6991 MIA=0.4515
+  seed 1 Proposed-DP-SecAgg-FedAvg    F1=0.7054 ROC=0.5239 FPR=0.7074 opF1=0.6991 MIA=0.4515
+  seed 1 sweep sigma=0.000 eps=0.00 F1=0.9535
+  seed 1 sweep sigma=0.050 eps=3043.55 F1=0.9521
+  seed 1 sweep sigma=0.100 eps=793.55 F1=0.9552
+  seed 1 sweep sigma=0.300 eps=121.12 F1=0.9530
+  seed 1 sweep sigma=0.600 eps=42.92 F1=0.9320
+  seed 1 sweep sigma=1.000 eps=21.55 F1=0.7942
+  seed 1 sweep sigma=2.047 eps=8.82 F1=0.7054
+=== seed 2 ===
+  seed 2 Centralized-Upper-Bound      F1=0.9595 ROC=0.9892 FPR=0.0931 opF1=0.9337 MIA=0.5163
+  seed 2 Isolated-Edge-Macro          F1=0.9434 ROC=0.9737
+  seed 2 Weighted-FedAvg              F1=0.9575 ROC=0.9875 FPR=0.1044 opF1=0.9244 MIA=0.5197
+  seed 2 Clipped-Weighted-FedAvg      F1=0.9593 ROC=0.9879 FPR=0.0997 opF1=0.9277 MIA=0.5175
+  seed 2 DP-Weighted-FedAvg           F1=0.7425 ROC=0.7794 FPR=0.1151 opF1=0.5611 MIA=0.5247
+  seed 2 Proposed-DP-SecAgg-FedAvg    F1=0.7425 ROC=0.7794 FPR=0.1151 opF1=0.5611 MIA=0.5247
+  seed 2 sweep sigma=0.000 eps=0.00 F1=0.9593
+  seed 2 sweep sigma=0.050 eps=3043.55 F1=0.9597
+  seed 2 sweep sigma=0.100 eps=793.55 F1=0.9588
+  seed 2 sweep sigma=0.300 eps=121.12 F1=0.9531
+  seed 2 sweep sigma=0.600 eps=42.92 F1=0.9438
+  seed 2 sweep sigma=1.000 eps=21.55 F1=0.9049
+  seed 2 sweep sigma=2.047 eps=8.82 F1=0.7425
+=== seed 3 ===
+  seed 3 Centralized-Upper-Bound      F1=0.9600 ROC=0.9895 FPR=0.1324 opF1=0.9373 MIA=0.5149
+  seed 3 Isolated-Edge-Macro          F1=0.9406 ROC=0.9733
+  seed 3 Weighted-FedAvg              F1=0.9564 ROC=0.9871 FPR=0.1301 opF1=0.9274 MIA=0.5139
+  seed 3 Clipped-Weighted-FedAvg      F1=0.9563 ROC=0.9871 FPR=0.1252 opF1=0.9294 MIA=0.5167
+  seed 3 DP-Weighted-FedAvg           F1=0.8906 ROC=0.7875 FPR=0.4546 opF1=0.8773 MIA=0.4493
+  seed 3 Proposed-DP-SecAgg-FedAvg    F1=0.8906 ROC=0.7875 FPR=0.4546 opF1=0.8773 MIA=0.4493
+  seed 3 sweep sigma=0.000 eps=0.00 F1=0.9563
+  seed 3 sweep sigma=0.050 eps=3043.55 F1=0.9572
+  seed 3 sweep sigma=0.100 eps=793.55 F1=0.9563
+  seed 3 sweep sigma=0.300 eps=121.12 F1=0.9549
+  seed 3 sweep sigma=0.600 eps=42.92 F1=0.9438
+  seed 3 sweep sigma=1.000 eps=21.55 F1=0.9050
+  seed 3 sweep sigma=2.047 eps=8.82 F1=0.8906
+=== seed 4 ===
+  seed 4 Centralized-Upper-Bound      F1=0.9592 ROC=0.9893 FPR=0.1260 opF1=0.9371 MIA=0.5108
+  seed 4 Isolated-Edge-Macro          F1=0.9425 ROC=0.9778
+  seed 4 Weighted-FedAvg              F1=0.9558 ROC=0.9858 FPR=0.1387 opF1=0.9171 MIA=0.5187
+  seed 4 Clipped-Weighted-FedAvg      F1=0.9559 ROC=0.9865 FPR=0.1202 opF1=0.9191 MIA=0.5205
+  seed 4 DP-Weighted-FedAvg           F1=0.8756 ROC=0.8241 FPR=0.2869 opF1=0.8277 MIA=0.4990
+  seed 4 Proposed-DP-SecAgg-FedAvg    F1=0.8756 ROC=0.8241 FPR=0.2869 opF1=0.8277 MIA=0.4990
+  seed 4 sweep sigma=0.000 eps=0.00 F1=0.9559
+  seed 4 sweep sigma=0.050 eps=3043.55 F1=0.9569
+  seed 4 sweep sigma=0.100 eps=793.55 F1=0.9550
+  seed 4 sweep sigma=0.300 eps=121.12 F1=0.9531
+  seed 4 sweep sigma=0.600 eps=42.92 F1=0.9430
+  seed 4 sweep sigma=1.000 eps=21.55 F1=0.9137
+  seed 4 sweep sigma=2.047 eps=8.82 F1=0.8756
+| Method | f1 | roc_auc | pr_auc | fpr | op_f1 | op_fpr | mia_auc | comm_mb | agg_latency_ms | epsilon |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Centralized-Upper-Bound | 0.9587 ± 0.0013 | 0.9890 ± 0.0005 | 0.9947 ± 0.0002 | 0.1074 ± 0.0200 | 0.9355 ± 0.0016 | 0.0302 ± 0.0022 | 0.5166 ± 0.0056 | 0.00 | - | - |
+| Isolated-Edge-Macro | 0.9405 ± 0.0030 | 0.9745 ± 0.0020 | 0.9847 ± 0.0019 | 0.2184 ± 0.0208 | 0.8564 ± 0.0158 | 0.0313 ± 0.0011 | - | 0.00 | - | - |
+| Weighted-FedAvg | 0.9553 ± 0.0019 | 0.9867 ± 0.0007 | 0.9935 ± 0.0004 | 0.1152 ± 0.0178 | 0.9246 ± 0.0045 | 0.0313 ± 0.0023 | 0.5201 ± 0.0043 | 11.10 | 0.2153 ± 0.0213 | 0.0000 ± 0.0000 |
+| Clipped-Weighted-FedAvg | 0.9558 ± 0.0022 | 0.9870 ± 0.0006 | 0.9937 ± 0.0003 | 0.1116 ± 0.0109 | 0.9265 ± 0.0044 | 0.0316 ± 0.0027 | 0.5207 ± 0.0037 | 11.10 | 0.2113 ± 0.0273 | 0.0000 ± 0.0000 |
+| DP-Weighted-FedAvg | 0.7973 ± 0.0820 | 0.7302 ± 0.1195 | 0.9402 ± 0.0344 | 0.3847 ± 0.2190 | 0.7410 ± 0.1227 | 0.2921 ± 0.2164 | 0.4799 ± 0.0322 | 11.10 | 0.5891 ± 0.0293 | 8.8160 ± 0.0000 |
+| Proposed-DP-SecAgg-FedAvg | 0.7973 ± 0.0820 | 0.7302 ± 0.1195 | 0.9402 ± 0.0344 | 0.3847 ± 0.2190 | 0.7410 ± 0.1227 | 0.2921 ± 0.2164 | 0.4799 ± 0.0322 | 11.14 | 12.2493 ± 0.1208 | 8.8160 ± 0.0000 |
+
+| noise multiplier | epsilon (delta=1e-5) | test F1 | ROC-AUC | PR-AUC | MIA AUC |
+|---|---|---|---|---|---|
+| 0.000 | inf (no noise) | 0.9558 ± 0.0022 | 0.9870 ± 0.0006 | 0.9937 ± 0.0003 | 0.5207 ± 0.0037 |
+| 0.050 | 3043.55 | 0.9556 ± 0.0034 | 0.9866 ± 0.0014 | 0.9935 ± 0.0007 | 0.5196 ± 0.0050 |
+| 0.100 | 793.55 | 0.9557 ± 0.0020 | 0.9865 ± 0.0007 | 0.9934 ± 0.0003 | 0.5157 ± 0.0039 |
+| 0.300 | 121.12 | 0.9529 ± 0.0016 | 0.9809 ± 0.0016 | 0.9899 ± 0.0011 | 0.5075 ± 0.0139 |
+| 0.600 | 42.92 | 0.9404 ± 0.0051 | 0.9487 ± 0.0218 | 0.9651 ± 0.0212 | 0.4851 ± 0.0092 |
+| 1.000 | 21.55 | 0.8855 ± 0.0511 | 0.8422 ± 0.0867 | 0.8788 ± 0.0655 | 0.4817 ± 0.0175 |
+| 2.047 | 8.82 | 0.7973 ± 0.0820 | 0.7302 ± 0.1195 | 0.9402 ± 0.0344 | 0.4799 ± 0.0322 |
+
